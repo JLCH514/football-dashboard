@@ -1,0 +1,118 @@
+{% extends "layout.html" %}
+{% block title %}Comparar Equipos{% endblock %}
+
+{% block content %}
+<h1>Comparar Equipos</h1>
+
+<form method="GET" class="compare-form">
+    <div class="compare-selectors">
+        <div>
+            <label>Liga</label>
+            <select name="league">
+                {% for name, lid in leagues.items() %}
+                <option value="{{ lid }}" {% if lid == league_id %}selected{% endif %}>{{ name }}</option>
+                {% endfor %}
+            </select>
+        </div>
+        <div>
+            <label>Equipo A</label>
+            <select name="team_a">
+                <option value="">-- seleccionar --</option>
+                {% for t in teams_compare %}
+                <option value="{{ t.id }}" {% if team_a and team_a.team.id == t.id %}selected{% endif %}>
+                    {{ t.name }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <div>
+            <label>Equipo B</label>
+            <select name="team_b">
+                <option value="">-- seleccionar --</option>
+                {% for t in teams_compare %}
+                <option value="{{ t.id }}" {% if team_b and team_b.team.id == t.id %}selected{% endif %}>
+                    {{ t.name }}
+                </option>
+                {% endfor %}
+            </select>
+        </div>
+        <button type="submit" class="btn-primary">Comparar</button>
+    </div>
+</form>
+
+{% if team_a and team_b and stats_a and stats_b %}
+<div class="compare-grid">
+
+    <div class="compare-col">
+        <img src="{{ team_a.team.logo }}" class="team-logo-lg" alt="">
+        <h2>{{ team_a.team.name }}</h2>
+    </div>
+
+    <div class="compare-stats">
+        {% set metrics = [
+            ('Victorias',      stats_a.fixtures.wins.total,         stats_b.fixtures.wins.total),
+            ('Empates',        stats_a.fixtures.draws.total,        stats_b.fixtures.draws.total),
+            ('Derrotas',       stats_a.fixtures.loses.total,        stats_b.fixtures.loses.total),
+            ('Goles a favor',  stats_a.goals.for.total.total,       stats_b.goals.for.total.total),
+            ('Goles en contra',stats_a.goals.against.total.total,   stats_b.goals.against.total.total),
+            ('Portería a cero',stats_a.clean_sheet.total,           stats_b.clean_sheet.total),
+        ] %}
+        {% for label, va, vb in metrics %}
+        <div class="compare-row">
+            <span class="compare-val {% if va > vb %}winner{% endif %}">{{ va }}</span>
+            <span class="compare-label">{{ label }}</span>
+            <span class="compare-val {% if vb > va %}winner{% endif %}">{{ vb }}</span>
+        </div>
+        {% endfor %}
+    </div>
+
+    <div class="compare-col">
+        <img src="{{ team_b.team.logo }}" class="team-logo-lg" alt="">
+        <h2>{{ team_b.team.name }}</h2>
+    </div>
+
+</div>
+
+<canvas id="compareChart" height="100"></canvas>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if team_a and team_b and stats_a and stats_b %}
+<script>
+new Chart(document.getElementById('compareChart'), {
+    type: 'radar',
+    data: {
+        labels: ['Victorias','Empates','Goles a favor','Goles en contra','Portería a cero'],
+        datasets: [
+            {
+                label: '{{ team_a.team.name }}',
+                data: [
+                    {{ stats_a.fixtures.wins.total }},
+                    {{ stats_a.fixtures.draws.total }},
+                    {{ stats_a.goals.for.total.total }},
+                    {{ stats_a.goals.against.total.total }},
+                    {{ stats_a.clean_sheet.total }}
+                ],
+                backgroundColor: 'rgba(34,197,94,0.2)',
+                borderColor: '#22c55e'
+            },
+            {
+                label: '{{ team_b.team.name }}',
+                data: [
+                    {{ stats_b.fixtures.wins.total }},
+                    {{ stats_b.fixtures.draws.total }},
+                    {{ stats_b.goals.for.total.total }},
+                    {{ stats_b.goals.against.total.total }},
+                    {{ stats_b.clean_sheet.total }}
+                ],
+                backgroundColor: 'rgba(239,68,68,0.2)',
+                borderColor: '#ef4444'
+            }
+        ]
+    },
+    options: { responsive: true }
+});
+</script>
+{% endif %}
+{% endblock %}

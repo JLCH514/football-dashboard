@@ -1,0 +1,54 @@
+{% extends "layout.html" %}
+{% block title %}Football Stats Dashboard{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <h1>Football Stats Dashboard</h1>
+    <p>Estadísticas en tiempo real de las mejores ligas del mundo</p>
+</section>
+
+{% if search_query %}
+<section class="search-results">
+    <h2>Resultados para "{{ search_query }}"</h2>
+
+    {% if search_teams %}
+    <h3>Equipos</h3>
+    <div class="cards-grid">
+        {% for item in search_teams %}
+        <a href="/team/{{ item.team.id }}" class="card">
+            <img src="{{ item.team.logo }}" alt="{{ item.team.name }}" class="card-logo">
+            <span>{{ item.team.name }}</span>
+            <small>{{ item.team.country }}</small>
+        </a>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if search_players %}
+    <h3>Jugadores</h3>
+    <div class="cards-grid">
+        {% for item in search_players %}
+        <a href="/player/{{ item.player.id }}" class="card">
+            <img src="{{ item.player.photo }}" alt="{{ item.player.name }}" class="card-logo">
+            <span>{{ item.player.name }}</span>
+            <small>{{ item.statistics[0].team.name if item.statistics else '' }}</small>
+        </a>
+        {% endfor %}
+    </div>
+    {% endif %}
+
+    {% if not search_teams and not search_players %}
+    <p class="empty">No se encontraron resultados.</p>
+    {% endif %}
+</section>
+{% else %}
+<section class="leagues-grid">
+    {% for name, league_id in leagues.items() %}
+    <a href="/league/{{ league_id }}" class="league-card">
+        <span class="league-name">{{ name }}</span>
+        <span class="league-arrow">→</span>
+    </a>
+    {% endfor %}
+</section>
+{% endif %}
+{% endblock %}

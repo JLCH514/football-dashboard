@@ -1,0 +1,90 @@
+{% extends "layout.html" %}
+{% block title %}{{ league_name }}{% endblock %}
+
+{% block content %}
+<div class="page-header">
+    <a href="/" class="back-link">← Ligas</a>
+    <h1>{{ league_name }}</h1>
+</div>
+
+<div class="league-layout">
+
+    <!-- Tabla de posiciones -->
+    <section class="card-section">
+        <h2>Tabla de Posiciones</h2>
+        <table class="standings-table">
+            <thead>
+                <tr>
+                    <th>#</th><th>Equipo</th><th>PJ</th><th>G</th><th>E</th>
+                    <th>P</th><th>GF</th><th>GC</th><th>DG</th><th>Pts</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for team in standings %}
+                <tr class="{% if team.rank <= 4 %}champions{% elif team.rank <= 6 %}europa{% elif team.rank >= standings|length - 2 %}relegation{% endif %}">
+                    <td>{{ team.rank }}</td>
+                    <td>
+                        <a href="/team/{{ team.team.id }}?league={{ league_id }}" class="team-link">
+                            <img src="{{ team.team.logo }}" alt="" class="team-logo-sm">
+                            {{ team.team.name }}
+                        </a>
+                    </td>
+                    <td>{{ team.all.played }}</td>
+                    <td>{{ team.all.win }}</td>
+                    <td>{{ team.all.draw }}</td>
+                    <td>{{ team.all.lose }}</td>
+                    <td>{{ team.all.goals.for }}</td>
+                    <td>{{ team.all.goals.against }}</td>
+                    <td>{{ team.goalsDiff }}</td>
+                    <td><strong>{{ team.points }}</strong></td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <div class="legend">
+            <span class="dot champions"></span> Champions &nbsp;
+            <span class="dot europa"></span> Europa &nbsp;
+            <span class="dot relegation"></span> Descenso
+        </div>
+    </section>
+
+    <div class="side-col">
+        <!-- Próximos partidos -->
+        <section class="card-section">
+            <h2>Próximos Partidos</h2>
+            {% for f in next_matches %}
+            <div class="fixture">
+                <span class="fixture-team">{{ f.teams.home.name }}</span>
+                <span class="fixture-vs">{{ f.fixture.date[:10] }}</span>
+                <span class="fixture-team right">{{ f.teams.away.name }}</span>
+            </div>
+            {% endfor %}
+        </section>
+
+        <!-- Resultados recientes -->
+        <section class="card-section">
+            <h2>Resultados Recientes</h2>
+            {% for f in last_matches %}
+            <div class="fixture">
+                <span class="fixture-team">{{ f.teams.home.name }}</span>
+                <span class="fixture-score">{{ f.goals.home }} - {{ f.goals.away }}</span>
+                <span class="fixture-team right">{{ f.teams.away.name }}</span>
+            </div>
+            {% endfor %}
+        </section>
+
+        <!-- Top goleadores -->
+        <section class="card-section">
+            <h2>Top Goleadores</h2>
+            {% for item in top_scorers %}
+            <a href="/player/{{ item.player.id }}" class="scorer-row">
+                <img src="{{ item.player.photo }}" alt="" class="player-photo-sm">
+                <span class="scorer-name">{{ item.player.name }}</span>
+                <span class="scorer-goals">{{ item.statistics[0].goals.total }} ⚽</span>
+            </a>
+            {% endfor %}
+        </section>
+    </div>
+
+</div>
+{% endblock %}

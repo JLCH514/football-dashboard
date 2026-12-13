@@ -1,0 +1,244 @@
+/* ── Variables ── */
+:root {
+    --bg: #0a0e1a;
+    --bg2: #111827;
+    --bg3: #1f2937;
+    --green: #22c55e;
+    --red: #ef4444;
+    --yellow: #eab308;
+    --text: #f1f5f9;
+    --muted: #94a3b8;
+    --border: #1e2d40;
+    --radius: 8px;
+}
+
+/* ── Reset & base ── */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: var(--bg); color: var(--text); font-family: 'Barlow', sans-serif; font-size: 15px; line-height: 1.6; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+
+/* ── Navbar ── */
+.navbar {
+    display: flex; align-items: center; gap: 1rem;
+    padding: 0.75rem 2rem;
+    background: var(--bg2);
+    border-bottom: 2px solid var(--green);
+    position: sticky; top: 0; z-index: 100;
+}
+.nav-logo {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.5rem; font-weight: 800;
+    color: var(--green);
+    white-space: nowrap;
+}
+.nav-search { display: flex; flex: 1; max-width: 420px; }
+.nav-search input {
+    flex: 1; padding: 0.45rem 0.75rem;
+    background: var(--bg3); border: 1px solid var(--border);
+    border-right: none; border-radius: var(--radius) 0 0 var(--radius);
+    color: var(--text); font-family: inherit;
+}
+.nav-search button {
+    padding: 0.45rem 1rem;
+    background: var(--green); color: #000; font-weight: 600;
+    border: none; border-radius: 0 var(--radius) var(--radius) 0;
+    cursor: pointer;
+}
+.nav-links a { color: var(--muted); font-weight: 500; padding: 0 0.5rem; }
+.nav-links a:hover { color: var(--green); }
+
+/* ── Container ── */
+.container { max-width: 1200px; margin: 0 auto; padding: 2rem 1.5rem; }
+
+/* ── Hero ── */
+.hero { text-align: center; padding: 3rem 0 2rem; }
+.hero h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    font-weight: 800; text-transform: uppercase; letter-spacing: 0.02em;
+}
+.hero p { color: var(--muted); margin-top: 0.5rem; }
+
+/* ── Leagues grid ── */
+.leagues-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 1rem; margin-top: 2rem;
+}
+.league-card {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.2rem 1.5rem;
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--green);
+    border-radius: var(--radius);
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.1rem; font-weight: 600; text-transform: uppercase;
+    transition: background 0.2s, border-color 0.2s;
+}
+.league-card:hover { background: var(--bg3); border-left-color: #16a34a; }
+.league-arrow { color: var(--green); }
+
+/* ── Page header ── */
+.page-header { margin-bottom: 1.5rem; }
+.back-link { color: var(--muted); font-size: 0.9rem; }
+.back-link:hover { color: var(--green); }
+.page-header h1 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2rem; font-weight: 800; text-transform: uppercase;
+    margin-top: 0.5rem;
+}
+
+/* ── League layout ── */
+.league-layout { display: grid; grid-template-columns: 1fr 320px; gap: 1.5rem; align-items: start; }
+@media (max-width: 900px) { .league-layout { grid-template-columns: 1fr; } }
+.side-col { display: flex; flex-direction: column; gap: 1rem; }
+
+/* ── Card section ── */
+.card-section {
+    background: var(--bg2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 1.25rem;
+}
+.card-section h2 {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 1.1rem; font-weight: 700; text-transform: uppercase;
+    letter-spacing: 0.05em; color: var(--green);
+    margin-bottom: 0.75rem;
+    padding-bottom: 0.5rem; border-bottom: 1px solid var(--border);
+}
+
+/* ── Standings table ── */
+.standings-table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+.standings-table th {
+    text-align: left; color: var(--muted); font-weight: 600;
+    padding: 0.4rem 0.5rem; border-bottom: 1px solid var(--border);
+}
+.standings-table td { padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--border); }
+.standings-table tr:hover td { background: var(--bg3); }
+.standings-table tr.champions td:first-child { border-left: 3px solid #3b82f6; }
+.standings-table tr.europa td:first-child { border-left: 3px solid #f59e0b; }
+.standings-table tr.relegation td:first-child { border-left: 3px solid var(--red); }
+.team-link { display: flex; align-items: center; gap: 0.5rem; }
+.team-logo-sm { width: 20px; height: 20px; object-fit: contain; }
+
+.legend { display: flex; gap: 1rem; margin-top: 0.75rem; font-size: 0.8rem; color: var(--muted); }
+.dot { display: inline-block; width: 10px; height: 10px; border-radius: 2px; }
+.dot.champions { background: #3b82f6; }
+.dot.europa { background: #f59e0b; }
+.dot.relegation { background: var(--red); }
+
+/* ── Fixtures ── */
+.fixture {
+    display: grid; grid-template-columns: 1fr auto 1fr;
+    gap: 0.5rem; align-items: center;
+    padding: 0.5rem 0; border-bottom: 1px solid var(--border);
+    font-size: 0.85rem;
+}
+.fixture:last-child { border-bottom: none; }
+.fixture-team { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.fixture-team.right { text-align: right; }
+.fixture-score, .fixture-vs {
+    background: var(--bg3); border-radius: 4px;
+    padding: 0.15rem 0.4rem; font-weight: 700; text-align: center;
+    white-space: nowrap; font-size: 0.8rem;
+}
+
+/* ── Scorers ── */
+.scorer-row {
+    display: flex; align-items: center; gap: 0.6rem;
+    padding: 0.4rem 0; border-bottom: 1px solid var(--border);
+}
+.scorer-row:last-child { border-bottom: none; }
+.player-photo-sm { width: 28px; height: 28px; border-radius: 50%; object-fit: cover; }
+.scorer-name { flex: 1; font-size: 0.9rem; }
+.scorer-goals { font-weight: 700; color: var(--green); }
+
+/* ── Stats grid ── */
+.stats-grid {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 1rem; margin: 1.5rem 0;
+}
+.stat-card {
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.25rem;
+    display: flex; flex-direction: column; align-items: center; text-align: center; gap: 0.25rem;
+}
+.stat-num {
+    font-family: 'Barlow Condensed', sans-serif;
+    font-size: 2.2rem; font-weight: 800; color: var(--green);
+}
+.stat-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; }
+
+/* ── Team header ── */
+.team-header { display: flex; align-items: center; gap: 1.25rem; margin-top: 0.5rem; }
+.team-logo-lg { width: 64px; height: 64px; object-fit: contain; }
+
+/* ── Player profile ── */
+.player-profile {
+    display: flex; gap: 1.5rem; align-items: center;
+    background: var(--bg2); border: 1px solid var(--border);
+    border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem;
+}
+.player-photo-lg { width: 80px; height: 80px; border-radius: 50%; object-fit: cover; }
+.player-info h1 { font-size: 1.75rem; font-weight: 800; }
+.player-info p { color: var(--muted); font-size: 0.9rem; }
+
+/* ── Compare ── */
+.compare-form { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem; margin-bottom: 2rem; }
+.compare-selectors { display: flex; gap: 1rem; flex-wrap: wrap; align-items: flex-end; }
+.compare-selectors label { font-size: 0.8rem; color: var(--muted); display: block; margin-bottom: 0.3rem; }
+.compare-selectors select, .compare-selectors input {
+    padding: 0.45rem 0.75rem; background: var(--bg3);
+    border: 1px solid var(--border); border-radius: var(--radius);
+    color: var(--text); font-family: inherit;
+}
+.compare-grid { display: grid; grid-template-columns: 1fr 2fr 1fr; gap: 1rem; align-items: start; margin-bottom: 2rem; }
+.compare-col { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; text-align: center; }
+.compare-col h2 { font-size: 1.1rem; font-weight: 700; }
+.compare-stats { display: flex; flex-direction: column; gap: 0.5rem; }
+.compare-row { display: grid; grid-template-columns: 1fr 2fr 1fr; align-items: center; text-align: center; gap: 0.5rem; padding: 0.4rem 0; border-bottom: 1px solid var(--border); }
+.compare-val { font-family: 'Barlow Condensed', sans-serif; font-size: 1.4rem; font-weight: 700; color: var(--muted); }
+.compare-val.winner { color: var(--green); }
+.compare-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; }
+
+/* ── Cards grid (búsqueda) ── */
+.cards-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.card {
+    background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.4rem; text-align: center;
+    font-size: 0.85rem;
+}
+.card:hover { background: var(--bg3); }
+.card-logo { width: 40px; height: 40px; object-fit: contain; }
+.card small { color: var(--muted); }
+
+/* ── Buttons ── */
+.btn-primary {
+    display: inline-block;
+    background: var(--green); color: #000;
+    font-weight: 700; padding: 0.6rem 1.25rem;
+    border: none; border-radius: var(--radius);
+    cursor: pointer; font-family: inherit; font-size: 0.95rem;
+    transition: background 0.2s;
+}
+.btn-primary:hover { background: #16a34a; }
+
+/* ── Botón favorito ── */
+.btn-fav {
+    background: var(--bg3); border: 1px solid var(--border);
+    color: var(--muted); border-radius: var(--radius);
+    padding: 0.25rem 0.6rem; font-size: 1.1rem; cursor: pointer;
+}
+.btn-fav:hover { color: var(--yellow); border-color: var(--yellow); }
+
+/* ── Misc ── */
+.empty { color: var(--muted); font-style: italic; margin-top: 1rem; }
+h2 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.5rem; font-weight: 700; margin-bottom: 1rem; }
+h3 { margin: 1.5rem 0 0.5rem; color: var(--muted); text-transform: uppercase; font-size: 0.85rem; letter-spacing: 0.05em; }
+
+/* ── Footer ── */
+footer { text-align: center; padding: 2rem; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--border); margin-top: 3rem; }
+footer a { color: var(--green); }

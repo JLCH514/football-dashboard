@@ -1,0 +1,167 @@
+{% extends "layout.html" %}
+{% block title %}{{ team.team.name if team else 'Equipo' }}{% endblock %}
+
+{% block content %}
+{% if team %}
+<div class="page-header">
+    <a href="/league/{{ league_id }}" class="back-link">← Liga</a>
+    <div class="team-header">
+        <img src="{{ team.team.logo }}" alt="{{ team.team.name }}" class="team-logo-lg">
+        <div>
+            <h1>{{ team.team.name }}</h1>
+            <p>{{ team.team.country }} · Fundado {{ team.team.founded }}</p>
+        </div>
+        <button data-favorite type="team" id="{{ team.team.id }}" name="{{ team.team.name }}" logo="{{ team.team.logo }}" class="btn-fav">★</button>
+    </div>
+</div>
+
+{% if stats %}
+<div class="stats-grid">
+    <div class="stat-card">
+        <span class="stat-num">{{ stats.fixtures.wins.total }}</span>
+        <span class="stat-label">Victorias</span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-num">{{ stats.fixtures.draws.total }}</span>
+        <span class="stat-label">Empates</span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-num">{{ stats.fixtures.loses.total }}</span>
+        <span class="stat-label">Derrotas</span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-num">{{ stats.goals.for.total.total }}</span>
+        <span class="stat-label">Goles a favor</span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-num">{{ stats.goals.against.total.total }}</span>
+        <span class="stat-label">Goles en contra</span>
+    </div>
+    <div class="stat-card">
+        <span class="stat-num">{{ stats.clean_sheet.total }}</span>
+        <span class="stat-label">Porterías a cero</span>
+    </div>
+</div>
+
+<!-- Gráficas de goles por partido -->
+<section class="card-section">
+    <h2>Goles por Partido (Local)</h2>
+    <canvas id="goalsChart" height="120"></canvas>
+</section>
+
+{% if advanced_stats %}
+<!-- Métricas avanzadas (últimos partidos) -->
+<section class="card-section">
+    <h2>Métricas Avanzadas (últimos {{ advanced_stats.matches_analyzed }} partidos)</h2>
+    <div class="stats-grid">
+        {% set stat_map = {
+            'Possession': ('Posesión %', '%'),
+            'Total Shots': ('Tiros totales', 'por partido'),
+            'Shots on Target': ('Tiros a puerta', 'por partido'),
+            'Corner Kicks': ('Esquinas', 'por partido'),
+            'Fouls': ('Faltas', 'por partido'),
+            'Yellow Cards': ('Tarjetas amarillas', 'por partido'),
+            'Red Cards': ('Tarjetas rojas', 'por partido'),
+            'Offsides': ('Fuera de juego', 'por partido'),
+            'Goalkeeper Saves': ('Paradas', 'por partido')
+        } %}
+        {% set precision = 0 %}
+        {% if advanced_stats.get('Shots on Target') and advanced_stats.get('Total Shots') %}
+        {% set precision = (advanced_stats['Shots on Target'] / advanced_stats['Total Shots'] * 100)|round(1) %}
+        {% endif %}
+        <div class="stat-card">
+            <span class="stat-num">{{ precision }}</span>
+            <span class="stat-label">Precisión de tiro</span>
+        </div>
+        {% for api_key, (label, unit) in stat_map.items() %}
+        {% if api_key in ['Possession', 'Total Shots', 'Shots on Target', 'Corner Kicks', 'Fouls'] and advanced_stats.get(api_key) is not none %}
+        <div class="stat-card">
+            <span class="stat-num">{{ advanced_stats[api_key] }}</span>
+            <span class="stat-label">{{ label }}</span>
+        </div>
+        {% endif %}
+        {% endfor %}
+    </div>
+</section>
+
+<!-- Gráfico de métricas avanzadas -->
+<section class="card-section">
+    <h2>Rendimiento por partido</h2>
+    <canvas id="advancedChart" height="140"></canvas>
+</section>
+{% endif %}
+
+<a href="/compare?league={{ league_id }}&team_a={{ team.team.id }}" class="btn-primary">
+    Comparar con otro equipo →
+</a>
+{% endif %}
+{% else %}
+<p>Equipo no encontrado.</p>
+{% endif %}
+{% endblock %}
+
+{% block scripts %}
+{% if stats %}
+<script>
+const goalsFor     = {{ stats.goals.for.minute | tojson }};
+const goalsAgainst = {{ stats.goals.against.minute | tojson }};
+const labels = Object.keys(goalsFor);
+const dataFor     = labels.map(k => goalsFor[k].total || 0);
+const dataAgainst = labels.map(k => goalsAgainst[k].total || 0);
+
+new Chart(document.getElementById('goalsChart'), {
+    type: 'bar',
+    data: {
+        labels,
+        datasets: [
+            { label: 'Goles a favor',    data: dataFor,     backgroundColor: '#22c55e' },
+            { label: 'Goles en contra',  data: dataAgainst, backgroundColor: '#ef4444' }
+        ]
+    },
+    options: { responsive: true, plugins: { legend: { position: 'top' } } }
+});
+</script>
+{% endif %}
+
+{% if advanced_stats %}
+<script>
+const advLabels = [];
+const advData = [];
+{% set stat_order = ['Possession', 'Total Shots', 'Shots on Target', 'Corner Kicks', 'Fouls'] %}
+{% set stat_labels = {
+    'Possession': 'Posesión %',
+    'Total Shots': 'Tiros totales',
+    'Shots on Target': 'Tiros a puerta',
+    'Corner Kicks': 'Esquinas',
+    'Fouls': 'Faltas'
+} %}
+{% for key in stat_order %}
+{% if advanced_stats.get(key) is not none %}
+advLabels.push('{{ stat_labels[key] }}');
+advData.push({{ advanced_stats[key] }});
+{% endif %}
+{% endfor %}
+
+new Chart(document.getElementById('advancedChart'), {
+    type: 'bar',
+    data: {
+        labels: advLabels,
+        datasets: [{
+            label: 'Promedio por partido',
+            data: advData,
+            backgroundColor: '#3b82f6',
+            borderColor: '#2563eb',
+            borderWidth: 1
+        }]
+    },
+    options: {
+        responsive: true,
+        plugins: { legend: { display: false } },
+        scales: {
+            y: { beginAtZero: true, title: { display: true, text: 'Valor promedio' } }
+        }
+    }
+});
+</script>
+{% endif %}
+{% endblock %}

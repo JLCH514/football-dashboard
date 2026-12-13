@@ -1,0 +1,29 @@
+{% extends "layout.html" %}
+{% block title %}{{ player.player.name if player else 'Jugador' }}{% endblock %}
+
+{% block content %}
+{% if player %}
+{% set p = player.player %}
+{% set s = player.statistics[0] %}
+<div class="player-profile">
+    <img src="{{ p.photo }}" alt="{{ p.name }}" class="player-photo-lg">
+    <div class="player-info">
+        <h1>{{ p.name }}</h1>
+        <p>{{ p.nationality }} · {{ p.age }} años</p>
+        <p>{{ s.team.name }} · {{ s.games.position }}</p>
+    </div>
+    <button data-favorite type="player" id="{{ p.id }}" name="{{ p.name }}" logo="{{ p.photo }}" class="btn-fav">★</button>
+</div>
+
+<div class="stats-grid">
+    <div class="stat-card"><span class="stat-num">{{ s.goals.total or 0 }}</span><span class="stat-label">Goles</span></div>
+    <div class="stat-card"><span class="stat-num">{{ s.goals.assists or 0 }}</span><span class="stat-label">Asistencias</span></div>
+    <div class="stat-card"><span class="stat-num">{{ s.games.appearences or 0 }}</span><span class="stat-label">Partidos</span></div>
+    <div class="stat-card"><span class="stat-num">{{ s.games.minutes or 0 }}</span><span class="stat-label">Minutos</span></div>
+    <div class="stat-card"><span class="stat-num">{{ s.cards.yellow or 0 }}</span><span class="stat-label">🟨 Amarillas</span></div>
+    <div class="stat-card"><span class="stat-num">{{ s.cards.red or 0 }}</span><span class="stat-label">🟥 Rojas</span></div>
+</div>
+{% else %}
+<p>Jugador no encontrado.</p>
+{% endif %}
+{% endblock %}

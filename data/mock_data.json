@@ -1,0 +1,244 @@
+{
+  "standings_39_2025": [
+    { "rank": 1, "team": { "id": 33, "name": "Manchester United", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426736.png", "country": "England" }, "all": { "played": 10, "win": 7, "draw": 2, "lose": 1, "goals": { "for": 22, "against": 8 } }, "points": 23, "goalsDiff": 14, "form": "WWWDW" },
+    { "rank": 2, "team": { "id": 40, "name": "Liverpool", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426739.png", "country": "England" }, "all": { "played": 10, "win": 6, "draw": 3, "lose": 1, "goals": { "for": 20, "against": 9 } }, "points": 21, "goalsDiff": 11, "form": "WDWWW" },
+    { "rank": 3, "team": { "id": 66, "name": "Manchester City", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426742.png", "country": "England" }, "all": { "played": 10, "win": 5, "draw": 4, "lose": 1, "goals": { "for": 18, "against": 10 } }, "points": 19, "goalsDiff": 8, "form": "DWWWD" },
+    { "rank": 4, "team": { "id": 65, "name": "Chelsea", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426745.png", "country": "England" }, "all": { "played": 10, "win": 5, "draw": 3, "lose": 2, "goals": { "for": 16, "against": 12 } }, "points": 18, "goalsDiff": 4, "form": "LWWWD" },
+    { "rank": 5, "team": { "id": 47, "name": "Arsenal", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426748.png", "country": "England" }, "all": { "played": 10, "win": 4, "draw": 5, "lose": 1, "goals": { "for": 14, "against": 11 } }, "points": 17, "goalsDiff": 3, "form": "DWDWW" },
+    { "rank": 6, "team": { "id": 48, "name": "Tottenham", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426751.png", "country": "England" }, "all": { "played": 10, "win": 4, "draw": 4, "lose": 2, "goals": { "for": 15, "against": 14 } }, "points": 16, "goalsDiff": 1, "form": "WLDWW" },
+    { "rank": 7, "team": { "id": 34, "name": "Newcastle", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426754.png", "country": "England" }, "all": { "played": 10, "win": 3, "draw": 5, "lose": 2, "goals": { "for": 12, "against": 12 } }, "points": 14, "goalsDiff": 0, "form": "DLDWW" },
+    { "rank": 18, "team": { "id": 42, "name": "Everton", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426757.png", "country": "England" }, "all": { "played": 10, "win": 2, "draw": 3, "lose": 5, "goals": { "for": 8, "against": 15 } }, "points": 9, "goalsDiff": -7, "form": "LLLDW" },
+    { "rank": 19, "team": { "id": 43, "name": "Leicester", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426760.png", "country": "England" }, "all": { "played": 10, "win": 1, "draw": 4, "lose": 5, "goals": { "for": 7, "against": 16 } }, "points": 7, "goalsDiff": -9, "form": "LDLDL" },
+    { "rank": 20, "team": { "id": 44, "name": "Leeds", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426763.png", "country": "England" }, "all": { "played": 10, "win": 1, "draw": 2, "lose": 7, "goals": { "for": 9, "against": 20 } }, "points": 5, "goalsDiff": -11, "form": "LLWLL" }
+  ],
+
+  "fixtures_next_39_2025": [
+    { "fixture": { "id": 9001, "date": "2025-12-15T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 33, "name": "Manchester United" }, "away": { "id": 40, "name": "Liverpool" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9002, "date": "2025-12-16T21:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 66, "name": "Manchester City" }, "away": { "id": 65, "name": "Chelsea" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9003, "date": "2025-12-17T19:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 47, "name": "Arsenal" }, "away": { "id": 48, "name": "Tottenham" } }, "goals": { "home": null, "away": null } }
+  ],
+
+  "fixtures_last_39_2025": [
+    { "fixture": { "id": 8001, "date": "2025-12-10T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 33, "name": "Manchester United" }, "away": { "id": 48, "name": "Tottenham" } }, "goals": { "home": 2, "away": 1 } },
+    { "fixture": { "id": 8002, "date": "2025-12-08T21:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 40, "name": "Liverpool" }, "away": { "id": 66, "name": "Manchester City" } }, "goals": { "home": 1, "away": 1 } },
+    { "fixture": { "id": 8003, "date": "2025-12-07T19:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 65, "name": "Chelsea" }, "away": { "id": 47, "name": "Arsenal" } }, "goals": { "home": 0, "away": 2 } }
+  ],
+
+  "team_33": { "id": 33, "name": "Manchester United", "country": "England", "founded": 1878, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426736.png" },
+  "team_40": { "id": 40, "name": "Liverpool", "country": "England", "founded": 1892, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426739.png" },
+  "team_66": { "id": 66, "name": "Manchester City", "country": "England", "founded": 1880, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426742.png" },
+  "team_65": { "id": 65, "name": "Chelsea", "country": "England", "founded": 1905, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426745.png" },
+  "team_47": { "id": 47, "name": "Arsenal", "country": "England", "founded": 1886, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426748.png" },
+  "team_48": { "id": 48, "name": "Tottenham", "country": "England", "founded": 1882, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426751.png" },
+
+  "team_stats_33_39_2025": { "fixtures": { "wins": { "total": 7 }, "draws": { "total": 2 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 22 }, "minute": { "0-15": { "total": 3 }, "16-30": { "total": 5 }, "31-45": { "total": 4 }, "46-60": { "total": 5 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 8 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 2 }, "31-45": { "total": 1 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 4 } },
+  "team_stats_40_39_2025": { "fixtures": { "wins": { "total": 6 }, "draws": { "total": 3 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 20 }, "minute": { "0-15": { "total": 4 }, "16-30": { "total": 3 }, "31-45": { "total": 5 }, "46-60": { "total": 4 }, "61-75": { "total": 2 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 9 }, "minute": { "0-15": { "total": 2 }, "16-30": { "total": 1 }, "31-45": { "total": 2 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 5 } },
+
+  "topscorers_39_2025": [
+    { "player": { "id": 101, "name": "Erling Haaland", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426766.png" }, "statistics": [ { "team": { "name": "Manchester City" }, "goals": { "total": 14 } } ] },
+    { "player": { "id": 102, "name": "Mohamed Salah", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426769.png" }, "statistics": [ { "team": { "name": "Liverpool" }, "goals": { "total": 12 } } ] },
+    { "player": { "id": 103, "name": "Marcus Rashford", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426772.png" }, "statistics": [ { "team": { "name": "Manchester United" }, "goals": { "total": 10 } } ] }
+  ],
+
+  "player_101_2025": { "player": { "id": 101, "name": "Erling Haaland", "nationality": "Noruega", "age": 25, "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426766.png" }, "statistics": [ { "team": { "name": "Manchester City" }, "games": { "position": "Delantero", "appearences": 10, "minutes": 850 }, "goals": { "total": 14, "assists": 3 }, "cards": { "yellow": 2, "red": 0 } } ] },
+
+  "fixture_statistics_9001": [
+    { "team": { "id": 33, "name": "Manchester United" }, "statistics": [ { "type": "Possession", "value": "55%" }, { "type": "Total Shots", "value": 12 }, { "type": "Shots on Target", "value": 5 }, { "type": "Corner Kicks", "value": 6 }, { "type": "Fouls", "value": 10 }, { "type": "Yellow Cards", "value": 2 }, { "type": "Red Cards", "value": 0 } ] },
+    { "team": { "id": 40, "name": "Liverpool" }, "statistics": [ { "type": "Possession", "value": "45%" }, { "type": "Total Shots", "value": 9 }, { "type": "Shots on Target", "value": 3 }, { "type": "Corner Kicks", "value": 4 }, { "type": "Fouls", "value": 12 }, { "type": "Yellow Cards", "value": 1 }, { "type": "Red Cards", "value": 0 } ] }
+  ],
+
+  "standings_140_2025": [
+    { "rank": 1, "team": { "id": 201, "name": "Real Madrid", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426800.png", "country": "Spain" }, "all": { "played": 10, "win": 8, "draw": 1, "lose": 1, "goals": { "for": 25, "against": 7 } }, "points": 25, "goalsDiff": 18, "form": "WWWDW" },
+    { "rank": 2, "team": { "id": 202, "name": "Barcelona", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426801.png", "country": "Spain" }, "all": { "played": 10, "win": 7, "draw": 2, "lose": 1, "goals": { "for": 23, "against": 8 } }, "points": 23, "goalsDiff": 15, "form": "WDWWW" },
+    { "rank": 3, "team": { "id": 203, "name": "Atletico Madrid", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426802.png", "country": "Spain" }, "all": { "played": 10, "win": 6, "draw": 3, "lose": 1, "goals": { "for": 18, "against": 9 } }, "points": 21, "goalsDiff": 9, "form": "DWWWD" },
+    { "rank": 4, "team": { "id": 204, "name": "Sevilla", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426803.png", "country": "Spain" }, "all": { "played": 10, "win": 5, "draw": 3, "lose": 2, "goals": { "for": 15, "against": 11 } }, "points": 18, "goalsDiff": 4, "form": "LWWWD" },
+    { "rank": 5, "team": { "id": 205, "name": "Real Sociedad", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426804.png", "country": "Spain" }, "all": { "played": 10, "win": 4, "draw": 4, "lose": 2, "goals": { "for": 13, "against": 12 } }, "points": 16, "goalsDiff": 1, "form": "DWDWW" },
+    { "rank": 6, "team": { "id": 206, "name": "Villarreal", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426805.png", "country": "Spain" }, "all": { "played": 10, "win": 4, "draw": 3, "lose": 3, "goals": { "for": 14, "against": 13 } }, "points": 15, "goalsDiff": 1, "form": "WLDWW" },
+    { "rank": 18, "team": { "id": 207, "name": "Cadiz", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426806.png", "country": "Spain" }, "all": { "played": 10, "win": 2, "draw": 2, "lose": 6, "goals": { "for": 8, "against": 16 } }, "points": 8, "goalsDiff": -8, "form": "LLLDW" },
+    { "rank": 19, "team": { "id": 208, "name": "Almeria", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426807.png", "country": "Spain" }, "all": { "played": 10, "win": 1, "draw": 3, "lose": 6, "goals": { "for": 7, "against": 17 } }, "points": 6, "goalsDiff": -10, "form": "LDLDL" },
+    { "rank": 20, "team": { "id": 209, "name": "Granada", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426808.png", "country": "Spain" }, "all": { "played": 10, "win": 1, "draw": 2, "lose": 7, "goals": { "for": 6, "against": 19 } }, "points": 5, "goalsDiff": -13, "form": "LLWLL" }
+  ],
+
+  "fixtures_next_140_2025": [
+    { "fixture": { "id": 9101, "date": "2025-12-15T21:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 201, "name": "Real Madrid" }, "away": { "id": 202, "name": "Barcelona" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9102, "date": "2025-12-16T21:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 203, "name": "Atletico Madrid" }, "away": { "id": 204, "name": "Sevilla" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9103, "date": "2025-12-17T19:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 205, "name": "Real Sociedad" }, "away": { "id": 206, "name": "Villarreal" } }, "goals": { "home": null, "away": null } }
+  ],
+
+  "fixtures_last_140_2025": [
+    { "fixture": { "id": 8101, "date": "2025-12-10T21:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 201, "name": "Real Madrid" }, "away": { "id": 206, "name": "Villarreal" } }, "goals": { "home": 3, "away": 1 } },
+    { "fixture": { "id": 8102, "date": "2025-12-08T21:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 202, "name": "Barcelona" }, "away": { "id": 203, "name": "Atletico Madrid" } }, "goals": { "home": 2, "away": 2 } },
+    { "fixture": { "id": 8103, "date": "2025-12-07T17:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 204, "name": "Sevilla" }, "away": { "id": 205, "name": "Real Sociedad" } }, "goals": { "home": 1, "away": 0 } }
+  ],
+
+  "team_201": { "id": 201, "name": "Real Madrid", "country": "Spain", "founded": 1902, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426800.png" },
+  "team_202": { "id": 202, "name": "Barcelona", "country": "Spain", "founded": 1899, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426801.png" },
+  "team_203": { "id": 203, "name": "Atletico Madrid", "country": "Spain", "founded": 1903, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426802.png" },
+
+  "team_stats_201_140_2025": { "fixtures": { "wins": { "total": 8 }, "draws": { "total": 1 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 25 }, "minute": { "0-15": { "total": 4 }, "16-30": { "total": 6 }, "31-45": { "total": 5 }, "46-60": { "total": 5 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 7 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 1 }, "31-45": { "total": 2 }, "46-60": { "total": 1 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 6 } },
+  "team_stats_202_140_2025": { "fixtures": { "wins": { "total": 7 }, "draws": { "total": 2 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 23 }, "minute": { "0-15": { "total": 5 }, "16-30": { "total": 4 }, "31-45": { "total": 6 }, "46-60": { "total": 4 }, "61-75": { "total": 2 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 8 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 2 }, "31-45": { "total": 1 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 5 } },
+
+  "topscorers_140_2025": [
+    { "player": { "id": 301, "name": "Vinicius Junior", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426810.png" }, "statistics": [ { "team": { "name": "Real Madrid" }, "goals": { "total": 13 } } ] },
+    { "player": { "id": 302, "name": "Robert Lewandowski", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426811.png" }, "statistics": [ { "team": { "name": "Barcelona" }, "goals": { "total": 12 } } ] },
+    { "player": { "id": 303, "name": "Antoine Griezmann", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426812.png" }, "statistics": [ { "team": { "name": "Atletico Madrid" }, "goals": { "total": 9 } } ] }
+  ],
+
+  "player_301_2025": { "player": { "id": 301, "name": "Vinicius Junior", "nationality": "Brasil", "age": 24, "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426810.png" }, "statistics": [ { "team": { "name": "Real Madrid" }, "games": { "position": "Delantero", "appearences": 10, "minutes": 820 }, "goals": { "total": 13, "assists": 5 }, "cards": { "yellow": 1, "red": 0 } } ] },
+
+  "standings_135_2025": [
+    { "rank": 1, "team": { "id": 401, "name": "Inter Milan", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426820.png", "country": "Italy" }, "all": { "played": 10, "win": 7, "draw": 2, "lose": 1, "goals": { "for": 21, "against": 6 } }, "points": 23, "goalsDiff": 15, "form": "WWWDW" },
+    { "rank": 2, "team": { "id": 402, "name": "AC Milan", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426821.png", "country": "Italy" }, "all": { "played": 10, "win": 6, "draw": 3, "lose": 1, "goals": { "for": 19, "against": 8 } }, "points": 21, "goalsDiff": 11, "form": "WDWWW" },
+    { "rank": 3, "team": { "id": 403, "name": "Juventus", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426822.png", "country": "Italy" }, "all": { "played": 10, "win": 6, "draw": 2, "lose": 2, "goals": { "for": 17, "against": 9 } }, "points": 20, "goalsDiff": 8, "form": "DWWWD" },
+    { "rank": 4, "team": { "id": 404, "name": "Napoli", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426823.png", "country": "Italy" }, "all": { "played": 10, "win": 5, "draw": 3, "lose": 2, "goals": { "for": 16, "against": 10 } }, "points": 18, "goalsDiff": 6, "form": "LWWWD" },
+    { "rank": 5, "team": { "id": 405, "name": "AS Roma", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426824.png", "country": "Italy" }, "all": { "played": 10, "win": 5, "draw": 2, "lose": 3, "goals": { "for": 15, "against": 11 } }, "points": 17, "goalsDiff": 4, "form": "DWDWW" },
+    { "rank": 6, "team": { "id": 406, "name": "Lazio", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426825.png", "country": "Italy" }, "all": { "played": 10, "win": 4, "draw": 3, "lose": 3, "goals": { "for": 13, "against": 12 } }, "points": 15, "goalsDiff": 1, "form": "WLDWW" },
+    { "rank": 18, "team": { "id": 407, "name": "Empoli", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426826.png", "country": "Italy" }, "all": { "played": 10, "win": 2, "draw": 2, "lose": 6, "goals": { "for": 8, "against": 15 } }, "points": 8, "goalsDiff": -7, "form": "LLLDW" },
+    { "rank": 19, "team": { "id": 408, "name": "Frosinone", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426827.png", "country": "Italy" }, "all": { "played": 10, "win": 1, "draw": 3, "lose": 6, "goals": { "for": 7, "against": 16 } }, "points": 6, "goalsDiff": -9, "form": "LDLDL" },
+    { "rank": 20, "team": { "id": 409, "name": "Sassuolo", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426828.png", "country": "Italy" }, "all": { "played": 10, "win": 1, "draw": 2, "lose": 7, "goals": { "for": 6, "against": 18 } }, "points": 5, "goalsDiff": -12, "form": "LLWLL" }
+  ],
+
+  "fixtures_next_135_2025": [
+    { "fixture": { "id": 9201, "date": "2025-12-15T19:45:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 401, "name": "Inter Milan" }, "away": { "id": 402, "name": "AC Milan" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9202, "date": "2025-12-16T19:45:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 403, "name": "Juventus" }, "away": { "id": 404, "name": "Napoli" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9203, "date": "2025-12-17T19:45:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 405, "name": "AS Roma" }, "away": { "id": 406, "name": "Lazio" } }, "goals": { "home": null, "away": null } }
+  ],
+
+  "fixtures_last_135_2025": [
+    { "fixture": { "id": 8201, "date": "2025-12-10T19:45:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 401, "name": "Inter Milan" }, "away": { "id": 404, "name": "Napoli" } }, "goals": { "home": 2, "away": 0 } },
+    { "fixture": { "id": 8202, "date": "2025-12-08T19:45:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 402, "name": "AC Milan" }, "away": { "id": 403, "name": "Juventus" } }, "goals": { "home": 1, "away": 1 } },
+    { "fixture": { "id": 8203, "date": "2025-12-07T19:45:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 404, "name": "Napoli" }, "away": { "id": 405, "name": "AS Roma" } }, "goals": { "home": 3, "away": 1 } }
+  ],
+
+  "team_401": { "id": 401, "name": "Inter Milan", "country": "Italy", "founded": 1908, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426820.png" },
+  "team_402": { "id": 402, "name": "AC Milan", "country": "Italy", "founded": 1899, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426821.png" },
+  "team_403": { "id": 403, "name": "Juventus", "country": "Italy", "founded": 1897, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426822.png" },
+
+  "team_stats_401_135_2025": { "fixtures": { "wins": { "total": 7 }, "draws": { "total": 2 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 21 }, "minute": { "0-15": { "total": 3 }, "16-30": { "total": 4 }, "31-45": { "total": 5 }, "46-60": { "total": 4 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 6 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 1 }, "31-45": { "total": 1 }, "46-60": { "total": 1 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 7 } },
+  "team_stats_402_135_2025": { "fixtures": { "wins": { "total": 6 }, "draws": { "total": 3 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 19 }, "minute": { "0-15": { "total": 4 }, "16-30": { "total": 3 }, "31-45": { "total": 4 }, "46-60": { "total": 3 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 8 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 2 }, "31-45": { "total": 1 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 5 } },
+
+  "topscorers_135_2025": [
+    { "player": { "id": 501, "name": "Lautaro Martinez", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426830.png" }, "statistics": [ { "team": { "name": "Inter Milan" }, "goals": { "total": 11 } } ] },
+    { "player": { "id": 502, "name": "Olivier Giroud", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426831.png" }, "statistics": [ { "team": { "name": "AC Milan" }, "goals": { "total": 9 } } ] },
+    { "player": { "id": 503, "name": "Dusan Vlahovic", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426832.png" }, "statistics": [ { "team": { "name": "Juventus" }, "goals": { "total": 8 } } ] }
+  ],
+
+  "player_501_2025": { "player": { "id": 501, "name": "Lautaro Martinez", "nationality": "Argentina", "age": 27, "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426830.png" }, "statistics": [ { "team": { "name": "Inter Milan" }, "games": { "position": "Delantero", "appearences": 10, "minutes": 840 }, "goals": { "total": 11, "assists": 2 }, "cards": { "yellow": 3, "red": 0 } } ] },
+
+  "standings_78_2025": [
+    { "rank": 1, "team": { "id": 601, "name": "Bayern Munich", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426840.png", "country": "Germany" }, "all": { "played": 10, "win": 7, "draw": 2, "lose": 1, "goals": { "for": 26, "against": 8 } }, "points": 23, "goalsDiff": 18, "form": "WWWDW" },
+    { "rank": 2, "team": { "id": 602, "name": "Borussia Dortmund", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426841.png", "country": "Germany" }, "all": { "played": 10, "win": 6, "draw": 3, "lose": 1, "goals": { "for": 22, "against": 10 } }, "points": 21, "goalsDiff": 12, "form": "WDWWW" },
+    { "rank": 3, "team": { "id": 603, "name": "RB Leipzig", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426842.png", "country": "Germany" }, "all": { "played": 10, "win": 6, "draw": 2, "lose": 2, "goals": { "for": 20, "against": 11 } }, "points": 20, "goalsDiff": 9, "form": "DWWWD" },
+    { "rank": 4, "team": { "id": 604, "name": "Bayer Leverkusen", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426843.png", "country": "Germany" }, "all": { "played": 10, "win": 5, "draw": 3, "lose": 2, "goals": { "for": 18, "against": 12 } }, "points": 18, "goalsDiff": 6, "form": "LWWWD" },
+    { "rank": 5, "team": { "id": 605, "name": "Eintracht Frankfurt", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426844.png", "country": "Germany" }, "all": { "played": 10, "win": 5, "draw": 2, "lose": 3, "goals": { "for": 16, "against": 13 } }, "points": 17, "goalsDiff": 3, "form": "DWDWW" },
+    { "rank": 18, "team": { "id": 606, "name": "Mainz 05", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426845.png", "country": "Germany" }, "all": { "played": 10, "win": 2, "draw": 2, "lose": 6, "goals": { "for": 9, "against": 16 } }, "points": 8, "goalsDiff": -7, "form": "LLLDW" },
+    { "rank": 19, "team": { "id": 607, "name": "Augsburg", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426846.png", "country": "Germany" }, "all": { "played": 10, "win": 1, "draw": 3, "lose": 6, "goals": { "for": 8, "against": 17 } }, "points": 6, "goalsDiff": -9, "form": "LDLDL" },
+    { "rank": 20, "team": { "id": 608, "name": "Darmstadt", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426847.png", "country": "Germany" }, "all": { "played": 10, "win": 1, "draw": 2, "lose": 7, "goals": { "for": 7, "against": 19 } }, "points": 5, "goalsDiff": -12, "form": "LLWLL" }
+  ],
+
+  "fixtures_next_78_2025": [
+    { "fixture": { "id": 9301, "date": "2025-12-15T19:30:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 601, "name": "Bayern Munich" }, "away": { "id": 602, "name": "Borussia Dortmund" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9302, "date": "2025-12-16T19:30:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 603, "name": "RB Leipzig" }, "away": { "id": 604, "name": "Bayer Leverkusen" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9303, "date": "2025-12-17T19:30:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 605, "name": "Eintracht Frankfurt" }, "away": { "id": 601, "name": "Bayern Munich" } }, "goals": { "home": null, "away": null } }
+  ],
+
+  "fixtures_last_78_2025": [
+    { "fixture": { "id": 8301, "date": "2025-12-10T19:30:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 601, "name": "Bayern Munich" }, "away": { "id": 603, "name": "RB Leipzig" } }, "goals": { "home": 4, "away": 2 } },
+    { "fixture": { "id": 8302, "date": "2025-12-08T19:30:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 602, "name": "Borussia Dortmund" }, "away": { "id": 604, "name": "Bayer Leverkusen" } }, "goals": { "home": 1, "away": 1 } },
+    { "fixture": { "id": 8303, "date": "2025-12-07T19:30:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 604, "name": "Bayer Leverkusen" }, "away": { "id": 605, "name": "Eintracht Frankfurt" } }, "goals": { "home": 2, "away": 0 } }
+  ],
+
+  "team_601": { "id": 601, "name": "Bayern Munich", "country": "Germany", "founded": 1900, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426840.png" },
+  "team_602": { "id": 602, "name": "Borussia Dortmund", "country": "Germany", "founded": 1909, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426841.png" },
+  "team_603": { "id": 603, "name": "RB Leipzig", "country": "Germany", "founded": 2009, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426842.png" },
+
+  "team_stats_601_78_2025": { "fixtures": { "wins": { "total": 7 }, "draws": { "total": 2 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 26 }, "minute": { "0-15": { "total": 5 }, "16-30": { "total": 6 }, "31-45": { "total": 6 }, "46-60": { "total": 4 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 8 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 1 }, "31-45": { "total": 2 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 6 } },
+  "team_stats_602_78_2025": { "fixtures": { "wins": { "total": 6 }, "draws": { "total": 3 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 22 }, "minute": { "0-15": { "total": 4 }, "16-30": { "total": 4 }, "31-45": { "total": 5 }, "46-60": { "total": 4 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 10 }, "minute": { "0-15": { "total": 2 }, "16-30": { "total": 2 }, "31-45": { "total": 2 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 4 } },
+
+  "topscorers_78_2025": [
+    { "player": { "id": 701, "name": "Harry Kane", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426850.png" }, "statistics": [ { "team": { "name": "Bayern Munich" }, "goals": { "total": 15 } } ] },
+    { "player": { "id": 702, "name": "Niclas Fullkrug", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426851.png" }, "statistics": [ { "team": { "name": "Borussia Dortmund" }, "goals": { "total": 10 } } ] },
+    { "player": { "id": 703, "name": "Florian Wirtz", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426852.png" }, "statistics": [ { "team": { "name": "Bayer Leverkusen" }, "goals": { "total": 8 } } ] }
+  ],
+
+  "player_701_2025": { "player": { "id": 701, "name": "Harry Kane", "nationality": "Inglaterra", "age": 31, "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426850.png" }, "statistics": [ { "team": { "name": "Bayern Munich" }, "games": { "position": "Delantero", "appearences": 10, "minutes": 900 }, "goals": { "total": 15, "assists": 4 }, "cards": { "yellow": 1, "red": 0 } } ] },
+
+  "standings_61_2025": [
+    { "rank": 1, "team": { "id": 801, "name": "PSG", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426860.png", "country": "France" }, "all": { "played": 10, "win": 8, "draw": 1, "lose": 1, "goals": { "for": 27, "against": 6 } }, "points": 25, "goalsDiff": 21, "form": "WWWDW" },
+    { "rank": 2, "team": { "id": 802, "name": "Marseille", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426861.png", "country": "France" }, "all": { "played": 10, "win": 6, "draw": 3, "lose": 1, "goals": { "for": 20, "against": 9 } }, "points": 21, "goalsDiff": 11, "form": "WDWWW" },
+    { "rank": 3, "team": { "id": 803, "name": "Lyon", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426862.png", "country": "France" }, "all": { "played": 10, "win": 6, "draw": 2, "lose": 2, "goals": { "for": 18, "against": 10 } }, "points": 20, "goalsDiff": 8, "form": "DWWWD" },
+    { "rank": 4, "team": { "id": 804, "name": "Monaco", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426863.png", "country": "France" }, "all": { "played": 10, "win": 5, "draw": 3, "lose": 2, "goals": { "for": 17, "against": 11 } }, "points": 18, "goalsDiff": 6, "form": "LWWWD" },
+    { "rank": 5, "team": { "id": 805, "name": "Lille", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426864.png", "country": "France" }, "all": { "played": 10, "win": 5, "draw": 2, "lose": 3, "goals": { "for": 15, "against": 12 } }, "points": 17, "goalsDiff": 3, "form": "DWDWW" },
+    { "rank": 18, "team": { "id": 806, "name": "Metz", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426865.png", "country": "France" }, "all": { "played": 10, "win": 2, "draw": 2, "lose": 6, "goals": { "for": 9, "against": 16 } }, "points": 8, "goalsDiff": -7, "form": "LLLDW" },
+    { "rank": 19, "team": { "id": 807, "name": "Clermont", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426866.png", "country": "France" }, "all": { "played": 10, "win": 1, "draw": 3, "lose": 6, "goals": { "for": 8, "against": 17 } }, "points": 6, "goalsDiff": -9, "form": "LDLDL" },
+    { "rank": 20, "team": { "id": 808, "name": "Le Havre", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426867.png", "country": "France" }, "all": { "played": 10, "win": 1, "draw": 2, "lose": 7, "goals": { "for": 7, "against": 19 } }, "points": 5, "goalsDiff": -12, "form": "LLWLL" }
+  ],
+
+  "fixtures_next_61_2025": [
+    { "fixture": { "id": 9401, "date": "2025-12-15T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 801, "name": "PSG" }, "away": { "id": 802, "name": "Marseille" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9402, "date": "2025-12-16T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 803, "name": "Lyon" }, "away": { "id": 804, "name": "Monaco" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9403, "date": "2025-12-17T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 805, "name": "Lille" }, "away": { "id": 801, "name": "PSG" } }, "goals": { "home": null, "away": null } }
+  ],
+
+  "fixtures_last_61_2025": [
+    { "fixture": { "id": 8401, "date": "2025-12-10T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 801, "name": "PSG" }, "away": { "id": 803, "name": "Lyon" } }, "goals": { "home": 3, "away": 1 } },
+    { "fixture": { "id": 8402, "date": "2025-12-08T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 802, "name": "Marseille" }, "away": { "id": 804, "name": "Monaco" } }, "goals": { "home": 2, "away": 1 } },
+    { "fixture": { "id": 8403, "date": "2025-12-07T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 804, "name": "Monaco" }, "away": { "id": 805, "name": "Lille" } }, "goals": { "home": 1, "away": 0 } }
+  ],
+
+  "team_801": { "id": 801, "name": "PSG", "country": "France", "founded": 1970, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426860.png" },
+  "team_802": { "id": 802, "name": "Marseille", "country": "France", "founded": 1899, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426861.png" },
+  "team_803": { "id": 803, "name": "Lyon", "country": "France", "founded": 1950, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426862.png" },
+
+  "team_stats_801_61_2025": { "fixtures": { "wins": { "total": 8 }, "draws": { "total": 1 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 27 }, "minute": { "0-15": { "total": 6 }, "16-30": { "total": 5 }, "31-45": { "total": 6 }, "46-60": { "total": 5 }, "61-75": { "total": 3 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 6 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 1 }, "31-45": { "total": 1 }, "46-60": { "total": 1 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 7 } },
+  "team_stats_802_61_2025": { "fixtures": { "wins": { "total": 6 }, "draws": { "total": 3 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 20 }, "minute": { "0-15": { "total": 4 }, "16-30": { "total": 3 }, "31-45": { "total": 5 }, "46-60": { "total": 4 }, "61-75": { "total": 2 }, "76-90": { "total": 2 } } }, "against": { "total": { "total": 9 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 2 }, "31-45": { "total": 2 }, "46-60": { "total": 2 }, "61-75": { "total": 1 }, "76-90": { "total": 1 } } } }, "clean_sheet": { "total": 5 } },
+
+  "topscorers_61_2025": [
+    { "player": { "id": 901, "name": "Kylian Mbappe", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426870.png" }, "statistics": [ { "team": { "name": "PSG" }, "goals": { "total": 16 } } ] },
+    { "player": { "id": 902, "name": "Mason Greenwood", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426871.png" }, "statistics": [ { "team": { "name": "Marseille" }, "goals": { "total": 10 } } ] },
+    { "player": { "id": 903, "name": "Alexandre Lacazette", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426872.png" }, "statistics": [ { "team": { "name": "Lyon" }, "goals": { "total": 9 } } ] }
+  ],
+
+  "player_901_2025": { "player": { "id": 901, "name": "Kylian Mbappe", "nationality": "Francia", "age": 26, "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426870.png" }, "statistics": [ { "team": { "name": "PSG" }, "games": { "position": "Delantero", "appearences": 10, "minutes": 880 }, "goals": { "total": 16, "assists": 6 }, "cards": { "yellow": 0, "red": 0 } } ] },
+
+  "standings_2_2025": [
+    { "rank": 1, "team": { "id": 1001, "name": "Real Madrid", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426800.png", "country": "Spain" }, "all": { "played": 6, "win": 5, "draw": 1, "lose": 0, "goals": { "for": 14, "against": 4 } }, "points": 16, "goalsDiff": 10, "form": "WWWDW" },
+    { "rank": 2, "team": { "id": 1002, "name": "Bayern Munich", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426840.png", "country": "Germany" }, "all": { "played": 6, "win": 4, "draw": 1, "lose": 1, "goals": { "for": 13, "against": 5 } }, "points": 13, "goalsDiff": 8, "form": "WDWWW" },
+    { "rank": 3, "team": { "id": 1003, "name": "Manchester City", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426742.png", "country": "England" }, "all": { "played": 6, "win": 4, "draw": 1, "lose": 1, "goals": { "for": 12, "against": 6 } }, "points": 13, "goalsDiff": 6, "form": "DWWWD" },
+    { "rank": 4, "team": { "id": 1004, "name": "PSG", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426860.png", "country": "France" }, "all": { "played": 6, "win": 3, "draw": 2, "lose": 1, "goals": { "for": 11, "against": 7 } }, "points": 11, "goalsDiff": 4, "form": "LWWWD" },
+    { "rank": 5, "team": { "id": 1005, "name": "Arsenal", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426748.png", "country": "England" }, "all": { "played": 6, "win": 3, "draw": 1, "lose": 2, "goals": { "for": 9, "against": 7 } }, "points": 10, "goalsDiff": 2, "form": "DWDWW" },
+    { "rank": 6, "team": { "id": 1006, "name": "Inter Milan", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426820.png", "country": "Italy" }, "all": { "played": 6, "win": 2, "draw": 2, "lose": 2, "goals": { "for": 8, "against": 8 } }, "points": 8, "goalsDiff": 0, "form": "WLDWW" },
+    { "rank": 7, "team": { "id": 1007, "name": "Barcelona", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426801.png", "country": "Spain" }, "all": { "played": 6, "win": 2, "draw": 1, "lose": 3, "goals": { "for": 7, "against": 9 } }, "points": 7, "goalsDiff": -2, "form": "DLDWW" },
+    { "rank": 8, "team": { "id": 1008, "name": "RB Leipzig", "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426842.png", "country": "Germany" }, "all": { "played": 6, "win": 1, "draw": 2, "lose": 3, "goals": { "for": 6, "against": 10 } }, "points": 5, "goalsDiff": -4, "form": "LLLDW" }
+  ],
+
+  "fixtures_next_2_2025": [
+    { "fixture": { "id": 9501, "date": "2025-12-11T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 1001, "name": "Real Madrid" }, "away": { "id": 1002, "name": "Bayern Munich" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9502, "date": "2025-12-12T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 1003, "name": "Manchester City" }, "away": { "id": 1004, "name": "PSG" } }, "goals": { "home": null, "away": null } },
+    { "fixture": { "id": 9503, "date": "2025-12-13T20:00:00+00:00", "status": { "long": "Not Started" } }, "teams": { "home": { "id": 1005, "name": "Arsenal" }, "away": { "id": 1006, "name": "Inter Milan" } }, "goals": { "home": null, "away": null } }
+  ],
+
+  "fixtures_last_2_2025": [
+    { "fixture": { "id": 8501, "date": "2025-12-04T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 1001, "name": "Real Madrid" }, "away": { "id": 1003, "name": "Manchester City" } }, "goals": { "home": 2, "away": 1 } },
+    { "fixture": { "id": 8502, "date": "2025-12-05T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 1002, "name": "Bayern Munich" }, "away": { "id": 1004, "name": "PSG" } }, "goals": { "home": 3, "away": 1 } },
+    { "fixture": { "id": 8503, "date": "2025-12-06T20:00:00+00:00", "status": { "long": "Finished" } }, "teams": { "home": { "id": 1005, "name": "Arsenal" }, "away": { "id": 1006, "name": "Inter Milan" } }, "goals": { "home": 1, "away": 0 } }
+  ],
+
+  "team_1001": { "id": 1001, "name": "Real Madrid", "country": "Spain", "founded": 1902, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426800.png" },
+  "team_1002": { "id": 1002, "name": "Bayern Munich", "country": "Germany", "founded": 1900, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426840.png" },
+  "team_1003": { "id": 1003, "name": "Manchester City", "country": "England", "founded": 1880, "logo": "https://cdn-icons-png.flaticon.com/512/2426/2426742.png" },
+
+  "team_stats_1001_2_2025": { "fixtures": { "wins": { "total": 5 }, "draws": { "total": 1 }, "loses": { "total": 0 } }, "goals": { "for": { "total": { "total": 14 }, "minute": { "0-15": { "total": 2 }, "16-30": { "total": 3 }, "31-45": { "total": 4 }, "46-60": { "total": 2 }, "61-75": { "total": 2 }, "76-90": { "total": 1 } } }, "against": { "total": { "total": 4 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 1 }, "31-45": { "total": 1 }, "46-60": { "total": 0 }, "61-75": { "total": 1 }, "76-90": { "total": 0 } } } }, "clean_sheet": { "total": 4 } },
+  "team_stats_1002_2_2025": { "fixtures": { "wins": { "total": 4 }, "draws": { "total": 1 }, "loses": { "total": 1 } }, "goals": { "for": { "total": { "total": 13 }, "minute": { "0-15": { "total": 3 }, "16-30": { "total": 2 }, "31-45": { "total": 3 }, "46-60": { "total": 2 }, "61-75": { "total": 2 }, "76-90": { "total": 1 } } }, "against": { "total": { "total": 5 }, "minute": { "0-15": { "total": 1 }, "16-30": { "total": 1 }, "31-45": { "total": 1 }, "46-60": { "total": 1 }, "61-75": { "total": 1 }, "76-90": { "total": 0 } } } }, "clean_sheet": { "total": 3 } },
+
+  "topscorers_2_2025": [
+    { "player": { "id": 1101, "name": "Erling Haaland", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426766.png" }, "statistics": [ { "team": { "name": "Manchester City" }, "goals": { "total": 6 } } ] },
+    { "player": { "id": 1102, "name": "Harry Kane", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426850.png" }, "statistics": [ { "team": { "name": "Bayern Munich" }, "goals": { "total": 5 } } ] },
+    { "player": { "id": 1103, "name": "Vinicius Junior", "photo": "https://cdn-icons-png.flaticon.com/512/2426/2426810.png" }, "statistics": [ { "team": { "name": "Real Madrid" }, "goals": { "total": 4 } } ] }
+  ],
+
+  "fixture_statistics_9501": [
+    { "team": { "id": 1001, "name": "Real Madrid" }, "statistics": [ { "type": "Possession", "value": "48%" }, { "type": "Total Shots", "value": 14 }, { "type": "Shots on Target", "value": 6 }, { "type": "Corner Kicks", "value": 5 }, { "type": "Fouls", "value": 9 }, { "type": "Yellow Cards", "value": 1 }, { "type": "Red Cards", "value": 0 } ] },
+    { "team": { "id": 1002, "name": "Bayern Munich" }, "statistics": [ { "type": "Possession", "value": "52%" }, { "type": "Total Shots", "value": 11 }, { "type": "Shots on Target", "value": 4 }, { "type": "Corner Kicks", "value": 7 }, { "type": "Fouls", "value": 11 }, { "type": "Yellow Cards", "value": 2 }, { "type": "Red Cards", "value": 0 } ] }
+  ]
+}
