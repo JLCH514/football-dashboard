@@ -1,7 +1,7 @@
 # ⚽ Football Stats Dashboard — CS50x 2026 Final Project
 
 **Autor:** Jose Leonardo Chirinos  
-**GitHub:** jlchc514  
+**GitHub:** JLCH514  
 **edX:** joseChirinos514  
 **Ciudad y país:** Caracas, Venezuela  
 **Fecha de grabación:** 13/12/2026
